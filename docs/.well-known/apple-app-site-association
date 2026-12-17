@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["P3MYL3MDD7.com.manroopkhela.andvoice"],
+        "components": [ { "/": "/i/*", "comment": "Invite links open &Voice" } ]
+      }
+    ]
+  }
+}
