@@ -1,19 +1,30 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>&amp;Voice</title>
-<link rel="stylesheet" href="/style.css">
-</head>
-<body>
-<main>
-  <h1>&amp;Voice</h1>
-  <p class="lead">A phone call that doesn't need you both free.</p>
-  <p class="dim">Push the red button and talk. They hear you when they can.</p>
-  <div class="grow"></div>
-  <p class="small">A family test for now, not in the App Store yet.<br>
-    Hello: <a class="plain" href="mailto:hello@andcircle.app">hello@andcircle.app</a></p>
-</main>
-</body>
-</html>
+<meta name="description" content="A phone call that doesn't need you both free. For iPhone and Apple Watch. Coming soon.">
+<link rel="icon" href="amp.png">
+<link rel="apple-touch-icon" href="amp.png">
+<style>
+:root{--ground:#fff;--ink:#101010;--muted:#5e5e5e;--red:#D7261E}
+@media (prefers-color-scheme:dark){:root{--ground:#121212;--ink:#f2f2f0;--muted:#a8a8a8}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--ground);color:var(--ink);font:18px/1.55 system-ui,-apple-system,Inter,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:680px;margin:0 auto;padding:56px 22px 56px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{height:76px;width:auto;border-radius:17px}
+h1{font-weight:900;font-size:clamp(56px,15vw,96px);line-height:1;margin:0;letter-spacing:-1px}
+.lede{font-size:clamp(21px,4.8vw,26px);font-weight:700;margin:30px 0 26px}
+.pill{display:inline-block;background:var(--red);color:#fff;border:2px solid var(--ink);font-weight:900;font-size:13px;letter-spacing:1px;text-transform:uppercase;padding:6px 12px;margin:0 0 40px}
+.card{background:var(--ground);border:3px solid var(--ink);padding:20px 22px;margin:0 0 18px}
+.card h2{font-weight:900;font-size:22px;margin:0 0 6px}
+.card p{margin:0;color:var(--muted)}
+footer{color:var(--muted);font-size:14px;margin-top:34px}
+</style></head><body><main>
+<div class="brand"><img src="amp.png" alt="&amp;"><h1>Voice</h1></div>
+<p class="lede">A phone call that doesn't need you both free.</p>
+<div class="pill">Coming soon</div>
+<div class="card"><h2>Push to talk</h2><p>Hold the red button and talk, up to 40 seconds. They hear you, or read your words, when they can. Then they talk back.</p></div>
+<div class="card"><h2>Light by design</h2><p>Only people you invite. No adverts, no read receipts, no "last seen". Notes clear after a week.</p></div>
+<div class="card"><h2>Your notes stay yours</h2><p>They live in your own iCloud. Nothing is sold or tracked.</p></div>
+<footer>This page uses no cookies and counts nothing. <a href="privacy/" style="color:inherit">Privacy</a> · <a href="mailto:hello@andcircle.app" style="color:inherit">hello@andcircle.app</a></footer>
+</main></body></html>
