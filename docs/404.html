@@ -16,15 +16,20 @@
   <p class="small" id="small" hidden>Don't have &amp;Voice yet? Ask the person who invited you.<br>It's a family test, not in the App Store yet.</p>
 </main>
 <script>
-// An invite link: andvoice.app/i/<code>?h=<hello seconds>. With &Voice installed and links set up, the phone opens the
+// An invite link: andvoice.app/i/<code>#h=<hello seconds>&f=<first name>. With &Voice installed and links set up, the phone opens the
 // app before this page ever loads; otherwise this page hands the code over to the app.
 (function () {
   var m = location.pathname.match(/^\/i\/([A-Za-z0-9_-]+)\/?$/);
   if (!m) return;
-  var h = new URLSearchParams(location.search).get("h");
-  var app = "andvoice://i/" + m[1] + (h && /^\d+$/.test(h) ? "?h=" + h : "");
+  // h (hello seconds) and f (their first name) ride after "#" since 19 Dec, so this server never sees the name.
+  var q = new URLSearchParams(location.hash.slice(1)), old = new URLSearchParams(location.search);
+  var h = q.get("h") || old.get("h"), f = q.get("f") || old.get("f");
+  var pass = new URLSearchParams();
+  if (h && /^\d+$/.test(h)) pass.set("h", h);
+  if (f) pass.set("f", f.slice(0, 30));
+  var app = "andvoice://i/" + m[1] + (pass.toString() ? "#" + pass.toString() : "");
   document.title = "You're invited to &Voice";
-  document.getElementById("lead").textContent = "Someone wants to talk to you on &Voice.";
+  document.getElementById("lead").textContent = (f ? f.slice(0, 30) : "Someone") + " wants to talk to you on &Voice.";
   document.getElementById("dim").textContent = h ? "There's a hello waiting for you." : "Open it in &Voice to accept.";
   var open = document.getElementById("open");
   open.href = app; open.hidden = false;
