@@ -1,70 +1,124 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>&amp;Voice: privacy</title>
-<link rel="icon" href="../amp.png">
+<meta name="description" content="What &amp;Voice knows, in plain words. Your notes live in your own iCloud, not with us.">
+<link rel="icon" href="https://andvoice.app/amp.png">
 <style>
 :root{--ground:#fff;--ink:#101010;--muted:#5e5e5e}
 @media (prefers-color-scheme:dark){:root{--ground:#121212;--ink:#f2f2f0;--muted:#a8a8a8}}
 *{box-sizing:border-box}
-html,body{margin:0;background:var(--ground);color:var(--ink);font:18px/1.55 system-ui,-apple-system,Inter,sans-serif;-webkit-text-size-adjust:100%}
-main{max-width:680px;margin:0 auto;padding:40px 22px 56px}
-h1{font-weight:900;font-size:clamp(44px,12vw,72px);line-height:1;margin:18px 0 8px}
-h2{font-weight:900;font-size:22px;margin:30px 0 6px}
+html,body{margin:0;background:var(--ground);color:var(--ink);font:18px/1.55 system-ui,-apple-system,"Helvetica Neue",sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:680px;margin:0 auto;padding:40px 22px 64px}
+h1{font-weight:900;font-size:clamp(44px,12vw,72px);line-height:1;margin:18px 0 10px;letter-spacing:-1px}
+.lede{font-size:clamp(21px,4.8vw,25px);font-weight:800;line-height:1.3;margin:22px 0 28px}
+.card{border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:18px 20px;margin:0 0 18px}
+.card h2{font-weight:900;font-size:22px;line-height:1.2;margin:0 0 6px}
+.card p{margin:0 0 8px}.card p:last-child{margin-bottom:0}
+.card ul{margin:4px 0 0;padding-left:22px}
 .soft{color:var(--muted)} li{margin:4px 0} a{color:var(--ink);font-weight:800}
+.never{background:var(--ink);color:var(--ground)} .never a{color:var(--ground)}
+footer{color:var(--muted);font-size:15px;margin-top:30px}
 </style></head><body><main>
-<p><a href="../">&larr; &amp;Voice</a></p>
+<p><a href="https://andvoice.app/">&larr; &amp;Voice</a></p>
 <h1>Privacy</h1>
-<p class="soft">Privacy policy for &amp;Voice and this website. Last updated 19 December 2026.</p>
+<p class="soft">Privacy policy for the &amp;Voice app and andvoice.app. Last updated 22 December 2026.</p>
 
-<p>&amp;Voice is for talking to the people you choose. In plain words: <b>we don't collect your voice notes or anything about you.</b> &amp;Voice is the pot you talk into; Apple's iCloud is the string. We never hold your notes.</p>
+<p class="lede">We don't collect your voice notes or anything about you. Your notes travel through your own iCloud, between you and the people you invite. We can't hear them or read them.</p>
 
-<h2>Who it's for</h2>
-<p>&amp;Voice is for people aged 13 and over. When it opens, &amp;Voice asks Apple for your age range (never your birthday), only to check you're 13 or over. Apple asks you, or your parent, before sharing it, and the answer stays on your phone.</p>
-
+<div class="card">
 <h2>Where your notes are kept</h2>
-<p>Voice notes and their written-out words are stored in Apple's iCloud, in a small space shared only by the two of you. It sits in the iCloud account of the person who sent the invite. Apple's iCloud sends and stores them, not us. We can't hear or read them. &amp;Voice doesn't add its own end-to-end encryption: your notes are protected the way Apple protects iCloud.</p>
+<p>Each pair of people gets one small space in Apple's iCloud, shared only by the two of you. It sits in the iCloud account of the person who sent the invite, and counts towards their iCloud storage.</p>
+<p>In that space: your voice notes, their written-out words, your first name, the talking head you picked (a cartoon, never a photo), and your moves if you play a game together.</p>
+<p>Apple's iCloud stores and carries them, not us. &amp;Voice doesn't add its own end-to-end encryption: your notes are protected the way Apple protects iCloud.</p>
+</div>
 
+<div class="card">
 <h2>Talking, not keeping</h2>
-<p>A note you haven't heard waits until you hear it. Once heard, it fades: when someone replies, or at midnight, whichever comes first. Until then you can play it again. It goes from your phone and from iCloud. That keeps &amp;Voice light; it isn't a promise that nobody can keep anything: someone could still record a note playing.</p>
+<p>A note waits until it's heard. Once heard, it fades when someone replies, or at midnight that day, whichever comes first. It goes from your phone and from iCloud.</p>
+<p>That keeps &amp;Voice light. It isn't a promise that nobody can keep anything: someone could record a note playing on another device.</p>
+</div>
 
-<h2>Your words, written out</h2>
-<p>Your phone writes out what you said, so people can read a note as well as hear it. This happens on your phone, with Apple's on-device speech recognition. Your voice is never sent anywhere to be read.</p>
+<div class="card">
+<h2>Your words, written out on your phone</h2>
+<p>Your phone writes out what you said, using Apple's speech recognition on the phone itself. &amp;Voice tells Apple's recogniser it must stay on the phone; if your phone can't do that, the note goes without words. Your voice is never sent anywhere to be read. The words travel with your note, only to the person you sent it to.</p>
+</div>
 
-<h2>What travels with you</h2>
-<ul>
-<li>Your first name, and your talking head if you pick one, so the people you talk to see who you are.</li>
-<li>Your moves in a game you play together, sent with your voice note.</li>
-</ul>
-<p>Only the people you talk to see these. We don't.</p>
+<div class="card">
+<h2>Microphone</h2>
+<p>&amp;Voice listens only while you hold the red button. Nothing is recorded in the background.</p>
+</div>
 
+<div class="card">
+<h2>Inviting someone</h2>
+<p>You pick a person from Contacts, or type their email or phone number. Apple's contact picker shows &amp;Voice only the one person you pick, never your address book.</p>
+<p>&amp;Voice asks Apple's iCloud to find that person's Apple Account, and the invite names them. Only they can open it: a forwarded link lets nobody else in. We never see the email or number.</p>
+<p>The link is on andvoice.app. Your first name rides in the part of the link after the "#", which a web browser never sends, so our website never sees it.</p>
+</div>
+
+<div class="card">
+<h2>Notifications</h2>
+<p>We don't run a push service. When a note arrives, Apple's iCloud sends your phone a plain "something changed" signal through Apple's push service. Your phone then fetches the note from iCloud and writes the alert itself: who is talking, and their words.</p>
+<p>Alerts and the lock-screen widget show names and words, so anyone holding your phone can see them. You can hide previews in your iPhone's Settings.</p>
+</div>
+
+<div class="card">
+<h2>Who it's for: 13 and over</h2>
+<p>On iPhones with iOS 26 or later, &amp;Voice asks Apple for your age range, never your birthday, only to check you're 13 or over. Apple asks you, or your parent, before sharing it. The answer stays on your phone. Under 13, &amp;Voice stops with a plain message.</p>
+</div>
+
+<div class="card">
 <h2>Reporting and blocking</h2>
-<p>If someone sends you something wrong, press REPORT while it plays. A copy stays on your phone and doesn't fade, so it can't disappear before you show someone. You can then send it to us, show someone you trust, or block them. <b>A report reaches us only if you press Send on the email.</b> We read it, reply, and in a serious case tell you how to take it further. We can't see anything else, and we can't remove anyone from &amp;Voice for everyone: blocking removes them from your phone, and their new invites to you are ignored. You can delete your kept copies in Settings › Reported.</p>
-
-<h2>Siri and AirPods</h2>
-<p>If you turn Siri on for &amp;Voice, Siri can read your new notes' words aloud (for example in your AirPods) and send replies you say, after reading them back to you. Siri is run by Apple under Apple's privacy policy.</p>
-
-<h2>Microphone and notifications</h2>
-<p>&amp;Voice uses the microphone only while you push the red button. Nothing is recorded in the background. Notifications show who is talking to you and their words.</p>
-
-<h2>Invite links</h2>
-<p>You invite someone with a link on andvoice.app. A link works once: when the first person joins, it closes. Send it only to the person you mean.</p>
-
-<h2>Leaving</h2>
-<p>Start fresh with someone and every note between you goes, from both phones and iCloud. Remove someone and the space between you closes. Delete the app and everything it kept on your phone goes too.</p>
-
-<h2>What &amp;Voice does not do</h2>
+<p>Press REPORT while a note plays. A copy stays on your phone and doesn't fade, so it can't disappear before you show someone. Then you choose:</p>
 <ul>
-<li>No adverts and no tracking.</li>
-<li>No analytics or third-party tools in the app.</li>
-<li>No accounts of ours: you use your own Apple Account.</li>
+<li><b>Send it to &amp;Voice:</b> an email from your own Mail app to hello@andcircle.app, with their name, their words and the sound. You see it all, and <b>it reaches us only if you press Send.</b></li>
+<li><b>Show someone I trust:</b> share it with a parent, a teacher, anyone you choose.</li>
+<li><b>Block:</b> they're removed and their invites to you are ignored.</li>
+</ul>
+<p>We read it, reply, and in a serious case tell you how to take it further. We can't see anything else, and we can't remove anyone from &amp;Voice for everyone.</p>
+<p>Your kept copies stay on your phone until you delete them (Settings › Reported). Your block list is kept in your own iCloud so it follows you to your other devices.</p>
+</div>
+
+<div class="card">
+<h2>Siri and AirPods</h2>
+<p>Only if you turn it on. Siri can read your new notes' words aloud (for example in your AirPods) and send replies you say, after reading them back to you. Siri is run by Apple, under Apple's privacy policy.</p>
+</div>
+
+<div class="card">
+<h2>Apple Watch</h2>
+<p>Your iPhone passes your people and unheard notes to your own Watch over Apple's watch connection. Notes recorded on the Watch go back to your iPhone, which writes out the words and sends them.</p>
+</div>
+
+<div class="card">
+<h2>Leaving</h2>
+<p><b>Start fresh</b> with someone and every note between you goes, from both phones and iCloud. <b>Remove</b> someone and the space between you closes. Delete the app and everything it kept on your phone goes too. Notes still waiting in iCloud fade or go as described above.</p>
+</div>
+
+<div class="card never">
+<h2>What &amp;Voice never does</h2>
+<ul>
+<li>No adverts, no tracking, no subscriptions.</li>
+<li>No analytics or third-party code in the app.</li>
+<li>No server of ours holding your notes, and no accounts of ours: you use your own Apple Account.</li>
 <li>No public profiles, search or strangers: only people you invite can reach you.</li>
-<li>No photos or video, and no forwarding from the app.</li>
+<li>No photos, no video, no location, and no forwarding.</li>
 <li>Nothing about you is sold or given to anyone.</li>
 </ul>
+</div>
 
+<div class="card">
+<h2>What Apple may send us</h2>
+<p>If you test &amp;Voice through TestFlight, Apple passes on the feedback and screenshots you choose to send, and crash reports. If you've agreed in your iPhone's settings to share analytics with app developers, Apple may send us anonymous crash reports. That's Apple's choice to offer and yours to make; &amp;Voice itself sends nothing.</p>
+</div>
+
+<div class="card">
 <h2>This website</h2>
 <p>andvoice.app uses no cookies and counts nothing. It's hosted by GitHub, which handles each visit like any web page.</p>
+</div>
 
+<div class="card">
 <h2>Contact</h2>
-<p>Questions or requests: <a href="mailto:hello@andcircle.app">hello@andcircle.app</a></p>
+<p>Questions, requests or worries: <a href="mailto:hello@andcircle.app">hello@andcircle.app</a>. &amp;Voice is made by one person, who reads every email.</p>
+</div>
+
+<footer><a href="https://andvoice.app/terms/">Terms</a> · <a href="mailto:hello@andcircle.app">hello@andcircle.app</a></footer>
 </main></body></html>
